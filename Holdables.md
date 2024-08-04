@@ -2,6 +2,7 @@ To make a holdable select the holdable exporter object under preview and press C
 ![image](https://github.com/user-attachments/assets/c79a8d95-e441-49d4-bbb5-19e73377347d)
 
 Now that you have duplicated it put all your information into the descriptor (we can leave the lefthandobject and righthandobject for now)
+
 ![image](https://github.com/user-attachments/assets/7f153734-06c4-48a3-9752-3351abd538aa)
 
 Now that you have put all your information in expand the holdable exporter (1) object so we can see everything inside it
