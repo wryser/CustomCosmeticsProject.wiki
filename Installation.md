@@ -1,2 +1,2 @@
 First of all you need to install unity, you can find a place to do that in a lot of places
-After you have unity installed you will need to install version 2022.3.2f1 for the project to work you can download that [here](unityhub://2022.3.21f1/bf09ca542b87)
+After you have unity installed you will need to install version 2022.3.2f1 for the project to work you can download that [here](https://unity.com/releases/editor/whats-new/2022.3.20)
