@@ -1,4 +1,4 @@
-First of all you need to install unity, you should be able to figure out how to get unity by googling it if you do need a tutorial [here is one](https://www.youtube.com/watch?v=Kh_FD0Ypdhg&ab_channel=Digestible), After you have unity installed you will need to install version 2022.3.2f1 for the project to work you can download that [here](https://unity.com/releases/editor/whats-new/2022.3.20)
+First of all you need to install unity, you should be able to figure out how to get unity by googling it if you do need a tutorial [here is one](https://www.youtube.com/watch?v=Kh_FD0Ypdhg&ab_channel=Digestible), After you have unity installed you will need to install version 2022.3.2f1 for the project to work you can download that [here](https://unity.com/releases/editor/whats-new/2022.3.2)
 
 Now that you have the correct editor installed you can install the CustomCosmetics Unity Project [here](https://github.com/wryser/CustomCosmeticsProject/archive/refs/heads/main.zip) and then unzip it
 
